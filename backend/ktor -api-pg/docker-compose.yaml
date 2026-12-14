@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: postgres:17
+    image: postgres:18
     container_name: postgres-ktor-api
     environment:
       POSTGRES_DB: ktor_api
@@ -9,7 +9,7 @@ services:
     ports:
       - "5432:5432"
     volumes:
-      - postgres-ktor-api:/var/lib/postgresql/data
+      - postgres18-ktor-api:/var/lib/postgresql
 
 volumes:
-  postgres-ktor-api:
+  postgres18-ktor-api:
